@@ -1,6 +1,6 @@
 Name: docbook-dtds
 Version: 4.5
-Release: 63.5
+Release: 63.6
 
 Summary: SGML and XML document type definitions for DocBook
 
